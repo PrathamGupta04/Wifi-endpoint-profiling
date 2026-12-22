@@ -49,6 +49,7 @@ python -m venv venv
 venv\Scripts\python.exe -m pip install -r requirements.txt
 cd frontend
 npm install
+Download `random_forest.joblib` from the [Releases page](https://github.com/PrathamGupta04/Wifi-endpoint-profiling/releases) and place it in the `models/` folder.
 ```
 
 ## How to run
