@@ -1,0 +1,15 @@
+MongoDB up: True
+Flask up: True   Vite up: False
+>>> PLEASE LOG IN AS ADMIN IN THE CHROME WINDOW (waiting up to 20 minutes) <<<
+saved 10_overview
+saved 11_live_devices
+saved 12_profiles
+saved 13_classify
+saved 14_models
+saved 15_security
+saved 16_overview_dark
+saved 17_live_devices_dark
+saved 18_models_dark
+saved 20_api_down
+saved 21_api_back
+DONE - screenshots are in docs\screens. Flask and Vite windows are left running.

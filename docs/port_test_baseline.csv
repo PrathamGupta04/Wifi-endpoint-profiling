@@ -1,0 +1,9 @@
+device,device_key,true_type,ml_class,label_source,test,test_flows,flow_accuracy,window20_accuracy,whole_device_prediction,confidence,correct
+041f57845d30,mac_041f57845d30,laptop,laptop,admin label,unseen device,2699,0.916,0.993,laptop,0.815,True
+1fa4892aefc6,mac_1fa4892aefc6,tablet,mobile,admin label,unseen device,1480,0.82,0.986,mobile,0.72,True
+2b93844f95a1,mac_2b93844f95a1,laptop,laptop,admin label,unseen device,2291,0.486,0.535,laptop,0.501,True
+364ba587689b,mac_364ba587689b,smartphone,mobile,admin label,unseen device,2001,0.895,1.0,mobile,0.822,True
+4f81eda38fbe + phone1,mac_4f81eda38fbe,smartphone,mobile,recording,unseen device,4000,0.895,0.99,mobile,0.785,True
+phone2,mac_58770dd008a0,smartphone,mobile,recording,unseen device,1892,0.573,0.67,mobile,0.538,True
+945a5a5a1574,mac_945a5a5a1574,smartphone,mobile,admin label,unseen device,566,0.901,1.0,mobile,0.837,True
+f7686c3417a6,mac_f7686c3417a6,laptop,laptop,admin label,unseen device,3633,0.536,0.663,laptop,0.572,True

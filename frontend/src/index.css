@@ -1,0 +1,52 @@
+:root {
+  --bg: #f1f5f9;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --brand: #3b82f6;
+  --brand-dark: #1d4ed8;
+  --green: #10b981;
+  --amber: #f59e0b;
+  --red: #ef4444;
+  --sidebar: #0f172a;
+  --topbar-bg: rgba(255, 255, 255, 0.92);
+  --hover: #f8fafc;
+  --track: #e2e8f0;
+  --soft: #f1f5f9;
+  --row-line: #f1f5f9;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #0b1220;
+  --card: #111827;
+  --text: #e5e7eb;
+  --muted: #94a3b8;
+  --border: #243044;
+  --sidebar: #070d19;
+  --topbar-bg: rgba(17, 24, 39, 0.9);
+  --hover: #162033;
+  --track: #243044;
+  --soft: #1b2638;
+  --row-line: #1b2638;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}

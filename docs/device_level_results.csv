@@ -1,0 +1,4 @@
+test,flow_accuracy,macro_f1,device_level_accuracy
+A. Random row split (same devices in train and test),0.8635072908672294,0.8630422674364605,
+"B. Time split per device (same devices, later flows)",0.789912095504971,0.75249989288781,0.96
+C. Unseen devices (10 classes with 2+ devices),0.408550664133389,0.14130636803313512,0.5164835164835165

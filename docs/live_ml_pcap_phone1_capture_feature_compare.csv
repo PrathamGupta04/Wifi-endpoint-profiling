@@ -1,0 +1,13 @@
+,our flows,training: all,training: smartphone
+FlowDuration,33797.264099121094,60176719.5,477979.5
+TotFwdPkts,1.0,3.0,2.0
+TotBwdPkts,1.0,3.0,2.0
+TotLenFwdPkts,38.0,128.0,0.0
+TotLenBwdPkts,88.0,172.0,200.5
+FwdPktLenMean,38.0,24.4,0.0
+FlowIATMean,12659.072875976562,2863295.5,121763.50594999999
+PktLenMean,64.5,49.28571428571429,72.95555555499999
+InitFwdWinByts,-1.0,-1.0,-1.0
+InitBwdWinByts,-1.0,62.0,177.0
+FwdHeaderLen,60.0,60.0,46.0
+Protocol,17.0,6.0,6.0

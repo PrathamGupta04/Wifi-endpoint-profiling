@@ -1,0 +1,117 @@
+"""
+Day 1-2: Dataset Exploration
+Project: Agentless Wi-Fi Endpoint Device Profiling Using Machine Learning
+
+PURPOSE:
+Run this FIRST, right after downloading the UNSW HomeNet CSV from Kaggle
+(dataset: mizanunswcyber/iot-and-non-iot-device-classification-dataset).
+
+Put the raw CSV file(s) into: data/raw/
+Then run: python src/01_explore_dataset.py
+
+This script does NOT assume exact column names in advance (Kaggle listing
+doesn't publish the full schema without login). It inspects whatever CSV
+you provide and prints out everything you need to plan feature engineering:
+- shape, column names, dtypes
+- which column is likely the device-type label
+- class distribution (device categories)
+- missing value report
+- basic numeric feature summary
+
+Output: docs/dataset_report.txt (for your project report / review)
+"""
+
+# import pandas as pd
+# import glob
+# import os
+
+# RAW_DIR = "data/raw"
+# REPORT_PATH = "docs/dataset_report.txt"
+
+# # Common label column name candidates seen in IoT device-classification datasets
+# LABEL_CANDIDATES = [
+#     "device_type", "device_category", "label", "class", "Device_Type",
+#     "DeviceType", "category", "device", "Device"
+# ]
+
+
+# def find_csv_files():
+#     files = glob.glob(os.path.join(RAW_DIR, "*.csv"))
+#     if not files:
+#         print(f"No CSV files found in {RAW_DIR}/")
+#         print("-> Download the UNSW HomeNet dataset from Kaggle and place the CSV(s) there.")
+#     return files
+
+
+# def guess_label_column(df):
+#     for cand in LABEL_CANDIDATES:
+#         if cand in df.columns:
+#             return cand
+#     # fallback: any column with a small number of unique string values
+#     obj_cols = df.select_dtypes(include="object").columns
+#     for col in obj_cols:
+#         n_unique = df[col].nunique()
+#         if 2 <= n_unique <= 40:
+#             return col
+#     return None
+
+
+# def explore_file(path, report_lines):
+#     print(f"\n{'='*70}\nExploring: {path}\n{'='*70}")
+#     report_lines.append(f"\n{'='*70}\nFILE: {path}\n{'='*70}")
+
+#     # Read a sample first in case the file is huge (UNSW HomeNet raw is ~200M rows)
+#     df = pd.read_csv(path, nrows=200000, low_memory=False)
+
+#     shape_line = f"Shape (sampled up to 200k rows): {df.shape}"
+#     print(shape_line)
+#     report_lines.append(shape_line)
+
+#     cols_line = f"\nColumns ({len(df.columns)}):\n" + "\n".join(df.columns.tolist())
+#     print(cols_line)
+#     report_lines.append(cols_line)
+
+#     dtypes_line = f"\nDtypes:\n{df.dtypes}"
+#     print(dtypes_line)
+#     report_lines.append(str(dtypes_line))
+
+#     label_col = guess_label_column(df)
+#     if label_col:
+#         vc = df[label_col].value_counts()
+#         label_line = f"\nGuessed label column: '{label_col}'\nClass distribution:\n{vc}"
+#         print(label_line)
+#         report_lines.append(label_line)
+#     else:
+#         report_lines.append("\nCould NOT auto-guess a label column. Inspect columns manually.")
+
+#     missing = df.isnull().sum()
+#     missing = missing[missing > 0].sort_values(ascending=False)
+#     missing_line = f"\nMissing values (top columns):\n{missing.head(20)}"
+#     print(missing_line)
+#     report_lines.append(missing_line)
+
+#     numeric_summary = df.select_dtypes(include="number").describe().T
+#     report_lines.append(f"\nNumeric feature summary (first 15):\n{numeric_summary.head(15)}")
+
+#     return df, label_col
+
+
+# def main():
+#     os.makedirs("docs", exist_ok=True)
+#     files = find_csv_files()
+#     report_lines = ["UNSW HomeNet Dataset - Exploration Report", "=" * 70]
+
+#     for f in files:
+#         explore_file(f, report_lines)
+
+#     with open(REPORT_PATH, "w") as out:
+#         out.write("\n".join(report_lines))
+
+#     print(f"\nFull report saved to: {REPORT_PATH}")
+#     print("\nNEXT STEP: open docs/dataset_report.txt, confirm the label column")
+#     print("and note which columns look like DHCP/protocol/flow-stat features.")
+#     print("Then move to src/02_feature_engineering.py")
+
+
+# if __name__ == "__main__":
+#     main()

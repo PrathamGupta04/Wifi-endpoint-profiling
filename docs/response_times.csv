@@ -1,0 +1,5 @@
+endpoint,calls,median_s,max_s,limit_s,result
+health,10,0.0126,0.0309,0.3,PASS
+stats,10,0.0314,0.0343,1.0,PASS
+profiles (limit 50),10,0.03,0.0318,1.0,PASS
+"classify-device (20 flows, not saved)",10,0.1436,0.1558,2.0,PASS

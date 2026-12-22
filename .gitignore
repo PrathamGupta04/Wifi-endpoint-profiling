@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Secrets - never upload
+backend/secrets.json
+backend/credentials.txt
+.env
+
+# Large data and captures (GitHub limit is 100 MB per file)
+data/
+
+# Large / old model files
+models/random_forest.joblib
+models/own_versions/
+
+# Local-only stuff
+logs/
+backups/
+.vscode/
+.github/modernize/
+*.log

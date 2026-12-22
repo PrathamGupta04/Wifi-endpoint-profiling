@@ -1,0 +1,26 @@
+{
+  "dataset": "19 device classes, 18,758 flows, 80/20 stratified split (3,752 test flows)",
+  "models": [
+    {
+      "name": "Random Forest",
+      "accuracy": 0.8918,
+      "precision": 0.8938,
+      "recall": 0.8928,
+      "f1": 0.8929
+    },
+    {
+      "name": "KNN",
+      "accuracy": 0.8129,
+      "precision": 0.8151,
+      "recall": 0.8146,
+      "f1": 0.8141
+    },
+    {
+      "name": "Logistic Regression",
+      "accuracy": 0.6663,
+      "precision": 0.6676,
+      "recall": 0.6696,
+      "f1": 0.6532
+    }
+  ]
+}

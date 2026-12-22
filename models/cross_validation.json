@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Random Forest",
+    "accuracy_mean": 0.8822,
+    "accuracy_std": 0.0043,
+    "precision_mean": 0.8835,
+    "precision_std": 0.0041,
+    "recall_mean": 0.8833,
+    "recall_std": 0.0043,
+    "f1_mean": 0.8829,
+    "f1_std": 0.0042,
+    "fold_accuracies": [
+      0.8851,
+      0.8769,
+      0.8854,
+      0.8771,
+      0.8867
+    ]
+  },
+  {
+    "name": "KNN",
+    "accuracy_mean": 0.8133,
+    "accuracy_std": 0.0036,
+    "precision_mean": 0.8141,
+    "precision_std": 0.0036,
+    "recall_mean": 0.8152,
+    "recall_std": 0.0037,
+    "f1_mean": 0.8139,
+    "f1_std": 0.0036,
+    "fold_accuracies": [
+      0.8137,
+      0.8068,
+      0.818,
+      0.8142,
+      0.8139
+    ]
+  },
+  {
+    "name": "Logistic Regression",
+    "accuracy_mean": 0.6725,
+    "accuracy_std": 0.0054,
+    "precision_mean": 0.6779,
+    "precision_std": 0.0078,
+    "recall_mean": 0.6758,
+    "recall_std": 0.0052,
+    "f1_mean": 0.6609,
+    "f1_std": 0.0062,
+    "fold_accuracies": [
+      0.6628,
+      0.6756,
+      0.6788,
+      0.6721,
+      0.6732
+    ]
+  }
+]

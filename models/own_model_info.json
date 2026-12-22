@@ -1,0 +1,308 @@
+{
+  "versions": [
+    {
+      "version": "legacy_20261122T002314",
+      "score": null,
+      "score_basis": "older script",
+      "deployed": true,
+      "classes": [
+        "laptop",
+        "smartphone"
+      ],
+      "honest_test": {
+        "unseen_devices_tested": 2,
+        "unseen_device_correct": 2,
+        "unseen_window20_accuracy_mean": 0.978,
+        "unseen_flow_accuracy_mean": 0.788
+      },
+      "trained_at": "2026-11-22T00:23:14"
+    },
+    {
+      "version": "20261127_222939",
+      "trained_at": "2026-11-27T22:29:39",
+      "sklearn_version": "1.8.0",
+      "classes": [
+        "laptop",
+        "smartphone",
+        "tablet"
+      ],
+      "devices": 5,
+      "flows_used": 7419,
+      "devices_by_class": {
+        "laptop": 2,
+        "smartphone": 2,
+        "tablet": 1
+      },
+      "honest_test": {
+        "unseen_devices_tested": 4,
+        "unseen_device_correct": 2,
+        "unseen_human_labelled_tested": 4,
+        "unseen_window20_accuracy_mean": 0.389,
+        "unseen_flow_accuracy_mean": 0.322,
+        "score": 0.5,
+        "score_basis": "unseen devices with a human label"
+      },
+      "score": 0.5,
+      "score_basis": "unseen devices with a human label",
+      "deployed": true,
+      "deploy_reason": "the current model has no test score"
+    },
+    {
+      "version": "20261127_223122",
+      "trained_at": "2026-11-27T22:31:22",
+      "sklearn_version": "1.8.0",
+      "classes": [
+        "laptop",
+        "smartphone",
+        "tablet"
+      ],
+      "devices": 5,
+      "flows_used": 7712,
+      "devices_by_class": {
+        "laptop": 2,
+        "smartphone": 2,
+        "tablet": 1
+      },
+      "honest_test": {
+        "unseen_devices_tested": 4,
+        "unseen_device_correct": 2,
+        "unseen_human_labelled_tested": 4,
+        "unseen_window20_accuracy_mean": 0.377,
+        "unseen_flow_accuracy_mean": 0.309,
+        "score": 0.5,
+        "score_basis": "unseen devices with a human label"
+      },
+      "score": 0.5,
+      "score_basis": "unseen devices with a human label",
+      "deployed": true,
+      "deploy_reason": "test 0.50 >= current 0.50"
+    },
+    {
+      "version": "20261127_232313",
+      "trained_at": "2026-11-27T23:23:13",
+      "sklearn_version": "1.8.0",
+      "classes": [
+        "laptop",
+        "smartphone",
+        "tablet"
+      ],
+      "devices": 4,
+      "flows_used": 9364,
+      "devices_by_class": {
+        "smartphone": 2,
+        "tablet": 1,
+        "laptop": 1
+      },
+      "honest_test": {
+        "unseen_devices_tested": 2,
+        "unseen_device_correct": 1,
+        "unseen_human_labelled_tested": 2,
+        "unseen_window20_accuracy_mean": 0.787,
+        "unseen_flow_accuracy_mean": 0.702,
+        "score": 0.5,
+        "score_basis": "unseen devices with a human label"
+      },
+      "score": 0.5,
+      "score_basis": "unseen devices with a human label",
+      "deployed": true,
+      "deploy_reason": "test 0.50 >= current 0.50"
+    },
+    {
+      "version": "20261128_111754",
+      "trained_at": "2026-11-28T11:17:54",
+      "sklearn_version": "1.8.0",
+      "classes": [
+        "laptop",
+        "smartphone",
+        "tablet"
+      ],
+      "devices": 4,
+      "flows_used": 9663,
+      "devices_by_class": {
+        "smartphone": 2,
+        "tablet": 1,
+        "laptop": 1
+      },
+      "honest_test": {
+        "unseen_devices_tested": 2,
+        "unseen_device_correct": 1,
+        "unseen_human_labelled_tested": 2,
+        "unseen_window20_accuracy_mean": 0.789,
+        "unseen_flow_accuracy_mean": 0.7,
+        "score": 0.5,
+        "score_basis": "unseen devices with a human label"
+      },
+      "score": 0.5,
+      "score_basis": "unseen devices with a human label",
+      "deployed": true,
+      "deploy_reason": "test 0.50 >= current 0.50"
+    },
+    {
+      "version": "20261128_112623",
+      "trained_at": "2026-11-28T11:26:23",
+      "sklearn_version": "1.8.0",
+      "classes": [
+        "laptop",
+        "mobile"
+      ],
+      "devices": 4,
+      "flows_used": 9663,
+      "devices_by_class": {
+        "mobile": 3,
+        "laptop": 1
+      },
+      "label_groups": {
+        "smartphone": "mobile",
+        "tablet": "mobile",
+        "laptop": "laptop"
+      },
+      "honest_test": {
+        "unseen_devices_tested": 3,
+        "unseen_device_correct": 3,
+        "unseen_human_labelled_tested": 3,
+        "unseen_window20_accuracy_mean": 0.986,
+        "unseen_flow_accuracy_mean": 0.897,
+        "score": 1.0,
+        "score_basis": "unseen devices with a human label"
+      },
+      "score": 1.0,
+      "score_basis": "unseen devices with a human label",
+      "deployed": true,
+      "deploy_reason": "test 1.00 >= current 0.50"
+    },
+    {
+      "version": "20261128_121822",
+      "trained_at": "2026-11-28T12:18:22",
+      "sklearn_version": "1.8.0",
+      "classes": [
+        "laptop",
+        "mobile"
+      ],
+      "devices": 5,
+      "flows_used": 12174,
+      "devices_by_class": {
+        "mobile": 3,
+        "laptop": 2
+      },
+      "label_groups": {
+        "smartphone": "mobile",
+        "tablet": "mobile",
+        "laptop": "laptop"
+      },
+      "honest_test": {
+        "unseen_devices_tested": 5,
+        "unseen_device_correct": 4,
+        "unseen_human_labelled_tested": 5,
+        "unseen_window20_accuracy_mean": 0.744,
+        "unseen_flow_accuracy_mean": 0.654,
+        "score": 0.8,
+        "score_basis": "unseen devices with a human label"
+      },
+      "score": 0.8,
+      "score_basis": "unseen devices with a human label",
+      "deployed": false,
+      "deploy_reason": "test 0.80 is worse than current 1.00"
+    },
+    {
+      "version": "20261129_114656",
+      "trained_at": "2026-11-29T11:46:56",
+      "sklearn_version": "1.8.0",
+      "classes": [
+        "laptop",
+        "mobile"
+      ],
+      "devices": 8,
+      "flows_used": 18401,
+      "devices_by_class": {
+        "mobile": 5,
+        "laptop": 3
+      },
+      "label_groups": {
+        "smartphone": "mobile",
+        "tablet": "mobile",
+        "laptop": "laptop"
+      },
+      "honest_test": {
+        "unseen_devices_tested": 8,
+        "unseen_device_correct": 8,
+        "unseen_human_labelled_tested": 8,
+        "unseen_window20_accuracy_mean": 0.859,
+        "unseen_flow_accuracy_mean": 0.753,
+        "score": 1.0,
+        "score_basis": "unseen devices with a human label"
+      },
+      "score": 1.0,
+      "score_basis": "unseen devices with a human label",
+      "deployed": true,
+      "deploy_reason": "tested on more devices (8 vs 3), a harder test",
+      "tested": {
+        "mac_041f57845d30": true,
+        "mac_1fa4892aefc6": true,
+        "mac_2b93844f95a1": true,
+        "mac_364ba587689b": true,
+        "mac_4f81eda38fbe": true,
+        "mac_58770dd008a0": true,
+        "mac_945a5a5a1574": true,
+        "mac_f7686c3417a6": true
+      }
+    }
+  ],
+  "active_version": "20261129_114656",
+  "active": {
+    "version": "20261129_114656",
+    "trained_at": "2026-11-29T11:46:56",
+    "sklearn_version": "1.8.0",
+    "classes": [
+      "laptop",
+      "mobile"
+    ],
+    "devices": 8,
+    "flows_used": 18401,
+    "devices_by_class": {
+      "mobile": 5,
+      "laptop": 3
+    },
+    "label_groups": {
+      "smartphone": "mobile",
+      "tablet": "mobile",
+      "laptop": "laptop"
+    },
+    "honest_test": {
+      "unseen_devices_tested": 8,
+      "unseen_device_correct": 8,
+      "unseen_human_labelled_tested": 8,
+      "unseen_window20_accuracy_mean": 0.859,
+      "unseen_flow_accuracy_mean": 0.753,
+      "score": 1.0,
+      "score_basis": "unseen devices with a human label"
+    },
+    "score": 1.0,
+    "score_basis": "unseen devices with a human label",
+    "deployed": true,
+    "deploy_reason": "tested on more devices (8 vs 3), a harder test",
+    "tested": {
+      "mac_041f57845d30": true,
+      "mac_1fa4892aefc6": true,
+      "mac_2b93844f95a1": true,
+      "mac_364ba587689b": true,
+      "mac_4f81eda38fbe": true,
+      "mac_58770dd008a0": true,
+      "mac_945a5a5a1574": true,
+      "mac_f7686c3417a6": true
+    }
+  },
+  "trained_at": "2026-11-29T11:46:56",
+  "classes": [
+    "laptop",
+    "mobile"
+  ],
+  "honest_test": {
+    "unseen_devices_tested": 8,
+    "unseen_device_correct": 8,
+    "unseen_human_labelled_tested": 8,
+    "unseen_window20_accuracy_mean": 0.859,
+    "unseen_flow_accuracy_mean": 0.753,
+    "score": 1.0,
+    "score_basis": "unseen devices with a human label"
+  }
+}

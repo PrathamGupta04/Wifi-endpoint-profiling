@@ -1,0 +1,2 @@
+capture,device_ip,flows,top1,top1_prob,top2,top2_prob,top3,top3_prob,share_of_flows_voting_smartphone
+phone1_capture,192.168.137.34,2827,smartphone,0.171,Audio,0.13,SmartBoard,0.125,0.347

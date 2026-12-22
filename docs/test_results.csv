@@ -1,0 +1,15 @@
+ID,Type,Description,Expected,Actual,Result
+TC01,Positive,Health check,status 200,status 200,PASS
+TC02,Positive,20 smartphone flows as one device,"201, smartphone","status 201, type smartphone",PASS
+TC03,Positive,20 printer flows as one device,"201, printer","status 201, type printer",PASS
+TC04,Positive,20 camera flows as one device,"201, Camera","status 201, type Camera",PASS
+TC05,Positive,Empty features give low confidence,"201, Unclassified","status 201, type Unclassified",PASS
+TC06,Positive,Read saved profiles,200 and a list,"status 200, 50 profiles",PASS
+TC07,Positive,Read statistics,200 with total_profiles,status 200,PASS
+TC08,Positive,Read model comparison,200 with 3 models,"status 200, 3 models",PASS
+TC09,Negative,Plain text instead of JSON,status 400,status 400,PASS
+TC10,Negative,Feature value is text,status 400,status 400,PASS
+TC11,Negative,Features sent as a list,status 400,status 400,PASS
+TC12,Negative,Empty flows list,status 400,status 400,PASS
+TC13,Negative,Flows field missing,status 400,status 400,PASS
+TC14,Negative,Unknown address,status 404,status 404,PASS

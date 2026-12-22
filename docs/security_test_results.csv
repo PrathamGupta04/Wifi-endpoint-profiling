@@ -1,0 +1,24 @@
+ID,Test,Expected,Actual,Result
+SEC01,Request without a token,401,401,PASS
+SEC02,Request with a made-up token,401,401,PASS
+SEC03,Wrong password,401,401,PASS
+SEC04,Unknown user gives the same message (no user guessing),"401, same message","401, same=True",PASS
+SEC05,NoSQL injection in the login form,400,400,PASS
+SEC06,Correct login returns a token,200 + token,200,PASS
+SEC07,Viewer cannot classify (admin only),403,403,PASS
+SEC08,Viewer can read the dashboard data,200,200,PASS
+SEC09,Viewer cannot list users (admin only),403,403,PASS
+SEC10,Account locks after 5 wrong passwords (even the right password is refused),"401 x5, then 423","[401, 401, 401, 401, 401], then 423",PASS
+SEC11,Admin can unlock the account,200,200,PASS
+SEC12,Token stops working after logout,401,401,PASS
+SEC13,Tampered token,401,401,PASS
+SEC14,Expired token,401,401,PASS
+SEC15,Unsigned token (algorithm none),401,401,PASS
+SEC16,Watcher endpoint without the API key,401,401,PASS
+SEC17,Watcher endpoint with the API key,200,200,PASS
+SEC18,Weak password is rejected,400,400,PASS
+SEC19,Security headers are sent,nosniff + DENY,"nosniff, DENY",PASS
+SEC20,A foreign website is not allowed by CORS,no allow header,,PASS
+SEC21,Oversized request body (6 MB),413,413,PASS
+SEC22,"Audit log records logins, failures, lockouts and denied access",all 4 actions present,"['access_denied', 'account_locked', 'login_failed', 'login_success']",PASS
+SEC23,Too many login requests from one computer,some 429,24 of 30 refused,PASS
